@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "input": "Create a contact for Alice Wonderland with email alice@example.com and phone 9876543210",
+    "expected": "create_contact",
+    "detected": "create_contact",
+    "pass": true,
+    "time_s": 0.454,
+    "raw_output": "{\n  \"intent\": \"create_contact\",\n  \"fields\": {\n    \"email\": \"alice@example.com\",\n    \"firstname\": \"Alice\",\n    \"lastname\": \"Wonderland\",\n    \"phone\": \"9876543210\"\n  }\n}"
+  },
+  {
+    "id": 2,
+    "input": "Show me the contact for alice@example.com",
+    "expected": "get_contact",
+    "detected": "get_contact",
+    "pass": true,
+    "time_s": 0.281,
+    "raw_output": "{\n  \"intent\": \"get_contact\",\n  \"fields\": {\n    \"email\": \"alice@example.com\"\n  }\n}"
+  },
+  {
+    "id": 3,
+    "input": "Update alice@example.com phone to 9999988888",
+    "expected": "update_contact",
+    "detected": "update_contact",
+    "pass": true,
+    "time_s": 0.408,
+    "raw_output": "{\n  \"intent\": \"update_contact\",\n  \"fields\": {\n    \"email\": \"alice@example.com\",\n    \"phone\": \"9999988888\"\n  }\n}"
+  },
+  {
+    "id": 4,
+    "input": "Draft a follow-up email for alice@example.com",
+    "expected": "draft_email",
+    "detected": "draft_email",
+    "pass": true,
+    "time_s": 0.253,
+    "raw_output": "{\n  \"intent\": \"draft_email\",\n  \"fields\": {\n    \"email\": \"alice@example.com\"\n  }\n}"
+  },
+  {
+    "id": 5,
+    "input": "Create a contact for Bob Martin with email bob@example.com working at Google as a Manager",
+    "expected": "create_contact",
+    "detected": "create_contact",
+    "pass": true,
+    "time_s": 0.261,
+    "raw_output": "{\n  \"intent\": \"create_contact\",\n  \"fields\": {\n    \"email\": \"bob@example.com\",\n    \"firstname\": \"Bob\",\n    \"lastname\": \"Martin\",\n    \"company\": \"Google\",\n    \"jobtitle\": \"Manager\"\n  }\n}"
+  },
+  {
+    "id": 6,
+    "input": "Show me Bob's details. His email is bob@example.com",
+    "expected": "get_contact",
+    "detected": "get_contact",
+    "pass": true,
+    "time_s": 0.195,
+    "raw_output": "{\n  \"intent\": \"get_contact\",\n  \"fields\": {\n    \"email\": \"bob@example.com\"\n  }\n}"
+  },
+  {
+    "id": 7,
+    "input": "Update bob@example.com, change job title to Senior Manager",
+    "expected": "update_contact",
+    "detected": "update_contact",
+    "pass": true,
+    "time_s": 0.226,
+    "raw_output": "{\n  \"intent\": \"update_contact\",\n  \"fields\": {\n    \"email\": \"bob@example.com\",\n    \"jobtitle\": \"Senior Manager\"\n  }\n}"
+  },
+  {
+    "id": 8,
+    "input": "Draft an intro email for bob@example.com",
+    "expected": "draft_email",
+    "detected": "draft_email",
+    "pass": true,
+    "time_s": 0.422,
+    "raw_output": "{\n  \"intent\": \"draft_email\",\n  \"fields\": {\n    \"email\": \"bob@example.com\"\n  }\n}"
+  },
+  {
+    "id": 9,
+    "input": "Create a new contact. Name: Charlie Brown, Email: charlie@abc.com, Phone: 1234509876, Company: ABC Corp",
+    "expected": "create_contact",
+    "detected": "create_contact",
+    "pass": true,
+    "time_s": 0.381,
+    "raw_output": "{\n  \"intent\": \"create_contact\",\n  \"fields\": {\n    \"email\": \"charlie@abc.com\",\n    \"firstname\": \"Charlie\",\n    \"lastname\": \"Brown\",\n    \"phone\": \"1234509876\",\n    \"company\": \"ABC Corp\"\n  }\n}"
+  },
+  {
+    "id": 10,
+    "input": "Show contact info for charlie@abc.com",
+    "expected": "get_contact",
+    "detected": "get_contact",
+    "pass": true,
+    "time_s": 0.196,
+    "raw_output": "{\n  \"intent\": \"get_contact\",\n  \"fields\": {\n    \"email\": \"charlie@abc.com\"\n  }\n}"
+  }
+]

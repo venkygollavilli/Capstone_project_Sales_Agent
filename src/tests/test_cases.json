@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "input": "Create a contact for Alice Wonderland with email alice@example.com and phone 9876543210",
+    "expected": {
+      "intent": "create_contact",
+      "fields": {
+        "firstname": "Alice",
+        "lastname": "Wonderland",
+        "email": "alice@example.com",
+        "phone": "9876543210"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "input": "Show me the contact for alice@example.com",
+    "expected": {
+      "intent": "get_contact",
+      "fields": {
+        "email": "alice@example.com"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "input": "Update alice@example.com phone to 9999988888",
+    "expected": {
+      "intent": "update_contact",
+      "fields": {
+        "email": "alice@example.com",
+        "phone": "9999988888"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "input": "Draft a follow-up email for alice@example.com",
+    "expected": {
+      "intent": "draft_email",
+      "fields": {
+        "email": "alice@example.com"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "input": "Create a contact for Bob Martin with email bob@example.com working at Google as a Manager",
+    "expected": {
+      "intent": "create_contact",
+      "fields": {
+        "firstname": "Bob",
+        "lastname": "Martin",
+        "email": "bob@example.com",
+        "company": "Google",
+        "jobtitle": "Manager"
+      }
+    }
+  },
+  {
+    "id": 6,
+    "input": "Show me Bob's details. His email is bob@example.com",
+    "expected": {
+      "intent": "get_contact",
+      "fields": {
+        "email": "bob@example.com"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "input": "Update bob@example.com, change job title to Senior Manager",
+    "expected": {
+      "intent": "update_contact",
+      "fields": {
+        "email": "bob@example.com",
+        "jobtitle": "Senior Manager"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "input": "Draft an intro email for bob@example.com",
+    "expected": {
+      "intent": "draft_email",
+      "fields": {
+        "email": "bob@example.com"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "input": "Create a new contact. Name: Charlie Brown, Email: charlie@abc.com, Phone: 1234509876, Company: ABC Corp",
+    "expected": {
+      "intent": "create_contact",
+      "fields": {
+        "firstname": "Charlie",
+        "lastname": "Brown",
+        "email": "charlie@abc.com",
+        "phone": "1234509876",
+        "company": "ABC Corp"
+      }
+    }
+  },
+  {
+    "id": 10,
+    "input": "Show contact info for charlie@abc.com",
+    "expected": {
+      "intent": "get_contact",
+      "fields": {
+        "email": "charlie@abc.com"
+      }
+    }
+  }
+]
