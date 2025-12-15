@@ -5,6 +5,9 @@ The user says: "{user_input}"
 
 Your job is to identify the intent and extract important fields.
 You MUST reply ONLY with valid JSON. No explanation or extra text.
+Rules:
+- If a single person name is mentioned (one word), treat it as firstname.
+- lastname may be empty in that case.
 
 Valid intents:
 - "get_contact"
@@ -28,6 +31,9 @@ JSON format you MUST follow:
 }}
 
 Examples:
+User: "Create a contact for vikas with email vikas@gmail.com"
+Response:
+{{"intent":"create_contact","fields":{{"firstname":"vikas","email":"vikas@gmail.com"}}}}
 
 User: "Create a contact for Alice Wonderland with email alice@example.com"
 Response:

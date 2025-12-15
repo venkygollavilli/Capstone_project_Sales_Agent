@@ -41,6 +41,8 @@ def handle_user_input(user_input: str):
     intent = parsed.get("intent")
     fields = parsed.get("fields", {})
 
+    print("DEBUG fields from LLM:", fields)
+
     if not intent:
         return "Sorry, I couldn't understand your request. Please rephrase."
 
@@ -52,7 +54,8 @@ def handle_user_input(user_input: str):
         return get_contact.run(email)
 
     elif intent == "create_contact":
-        return create_contact.run({"data": fields})
+        return create_contact.run(fields)
+
 
 
     elif intent == "update_contact":
@@ -62,7 +65,8 @@ def handle_user_input(user_input: str):
 
         updates = fields.copy()
         updates.pop("email", None)
-        return update_contact.run({"data": fields})
+        return update_contact.run(fields)
+
 
 
     elif intent == "draft_email":

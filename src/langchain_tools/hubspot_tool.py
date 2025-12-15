@@ -36,18 +36,32 @@ def get_contact(email: str) -> str:
 # TOOL 2: CREATE CONTACT
 # ---------------------------------------------------------
 @tool
-def create_contact(data: Dict[str, Any]) -> str:
+def create_contact(
+    email: str,
+    firstname: str = "",
+    lastname: str = "",
+    phone: str = "",
+    company: str = "",
+    jobtitle: str = ""
+) -> str:
     """
-    Create a new contact in HubSpot CRM.
+    Create a new contact in HubSpot CRM using provided contact details.
     """
-    email = data.get("email")
-
     if not email:
         return "Email is required to create a contact."
 
     existing = crm.get_contact_by_email(email)
     if existing:
         return "Contact already exists."
+
+    data = {
+        "email": email,
+        "firstname": firstname,
+        "lastname": lastname,
+        "phone": phone,
+        "company": company,
+        "jobtitle": jobtitle
+    }
 
     result = crm.create_contact(data)
     return f"Contact created successfully. ID: {result['id']}"
@@ -57,21 +71,26 @@ def create_contact(data: Dict[str, Any]) -> str:
 # TOOL 3: UPDATE CONTACT
 # ---------------------------------------------------------
 @tool
-def update_contact(data: Dict[str, Any]) -> str:
+def update_contact(email: str, firstname: str = None, lastname: str = None,
+                   phone: str = None, company: str = None, jobtitle: str = None) -> str:
     """
     Update an existing contact using email.
     """
-    email = data.get("email")
-
-    if not email:
-        return "Email is required to update contact."
-
     contact = crm.get_contact_by_email(email)
     if not contact:
         return "Contact not found, cannot update."
 
-    updates = data.copy()
-    updates.pop("email", None)
+    updates = {}
+    if firstname:
+        updates["firstname"] = firstname
+    if lastname:
+        updates["lastname"] = lastname
+    if phone:
+        updates["phone"] = phone
+    if company:
+        updates["company"] = company
+    if jobtitle:
+        updates["jobtitle"] = jobtitle
 
     crm.update_contact(contact["id"], updates)
     return "Contact updated successfully."

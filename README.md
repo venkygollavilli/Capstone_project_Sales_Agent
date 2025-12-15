@@ -47,6 +47,32 @@ Modules:
 - Update rahul@test.com phone 8888888888
 - Draft a follow-up email for rahul@test.com
 
+Prompt 1
+Create a contact for Rahul Sharma with email rahul@gmail.com and phone 8888888888
+
+Prompt 2
+Create a contact for Rahul Sharma with email rahul@gmail.com
+
+Prompt 3
+Show me the contact for rahul@gmail.com
+
+Prompt 4
+Show me the contact for unknownuser@gmail.com
+
+Prompt 5
+Update rahul@gmail.com phone to 9999999999
+
+Prompt 6
+Update phone number to 7777777777
+
+Prompt 7
+Please save Rahul’s details, his email is rahul@gmail.com
+
+Prompt 8
+I want to see Rahul’s contact details
+
+Prompt 9
+Tell me a joke
 ---
 
 ## How to Run
